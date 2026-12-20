@@ -1,0 +1,9 @@
+# Keep real scans and their output out of the repo
+scans/
+test_scan/
+output/
+*.ply
+*.stl
+*.mp4
+.venv/
+__pycache__/
