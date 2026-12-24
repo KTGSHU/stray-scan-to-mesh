@@ -66,6 +66,11 @@ Results go to `path/to/recording/output/`. `python3 stray_to_mesh.py -h` lists a
 - Open3D 0.20's older `ScalableTSDFVolume` returns empty meshes, so this uses the newer `VoxelBlockGrid`. Tested with Open3D 0.19 and 0.20.
 - Your scans can show the inside of your home. Don't commit real recordings or their output to a public repo.
 
+## Related projects
+
+- [robot-vacuum-lift](https://github.com/KTGSHU/robot-vacuum-lift): lifts that carry a robot vacuum between floor levels.
+- [deebot-600-uart](https://github.com/KTGSHU/deebot-600-uart): talking to a Deebot 600 over its internal UART.
+
 ## License
 
 MIT
